@@ -13,19 +13,19 @@ import lombok.*;
 public class UserRegisterRequest {
 
     @NotBlank
-    @Size(min = 3, max = 20, message = "*First name must be between 3 and 20 characters long")
+    @Size(min = 2, max = 20, message = "*First name must be between 2 and 20 characters long")
     private String firstName;
 
     @NotBlank
-    @Size(min = 3, max = 20, message = "*Last name must be between 3 and 20 characters long")
+    @Size(min = 2, max = 20, message = "*Last name must be between 2 and 20 characters long")
     private String lastName;
 
     @NotBlank
-    @Size(min = 3, message = "*Username must be at least 3 characters long")
+    @Size(min = 3, max = 50, message = "*Username must be between 3 and 50 characters long")
     private String username;
 
     @NotBlank
-    @Size(min = 3, message = "*Password must be at least 3 characters long")
+    @Size(min = 3, max = 50, message = "*Password must be between 3 and 50 characters long")
     private String password;
 
     @NotBlank
